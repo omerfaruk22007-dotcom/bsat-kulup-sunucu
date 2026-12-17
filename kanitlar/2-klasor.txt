@@ -1,0 +1,2 @@
+drwxrwxr-x 2 omerfaruk kulup 4096 Dec 18 02:46 /srv/kulup
+kulup:x:1001:omerfaruk

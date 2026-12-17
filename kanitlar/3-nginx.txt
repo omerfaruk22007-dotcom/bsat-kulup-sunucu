@@ -1,0 +1,28 @@
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-18 02:48:13 +03; 11ms ago
+ Invocation: 379f8085f8254e25af54e206b5dd59ea
+       Docs: man:nginx(8)
+    Process: 2092 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+    Process: 2098 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+   Main PID: 2104 (nginx)
+      Tasks: 13 (limit: 19023)
+     Memory: 12.3M (peak: 12.6M)
+        CPU: 34ms
+     CGroup: /system.slice/nginx.service
+             ├─2104 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"
+             ├─2105 "nginx: worker process"
+             ├─2106 "nginx: worker process"
+             ├─2107 "nginx: worker process"
+             ├─2108 "nginx: worker process"
+             ├─2109 "nginx: worker process"
+             ├─2110 "nginx: worker process"
+             ├─2111 "nginx: worker process"
+             ├─2112 "nginx: worker process"
+             ├─2113 "nginx: worker process"
+             ├─2114 "nginx: worker process"
+             ├─2115 "nginx: worker process"
+             └─2116 "nginx: worker process"
+
+Dec 18 02:48:13 Omer systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 18 02:48:13 Omer systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.

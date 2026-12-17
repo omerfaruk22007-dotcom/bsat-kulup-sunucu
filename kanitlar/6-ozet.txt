@@ -1,0 +1,29 @@
+=== REPO ===
+origin	git@github.com:omerfaruk22007-dotcom/bsat-kulup-sunucu.git (fetch)
+origin	git@github.com:omerfaruk22007-dotcom/bsat-kulup-sunucu.git (push)
+=== COMMITS ===
+9d90e31 Adım 5: nginx erisim logu ve 8062 port kontrolu
+16f7698 Adım 4: /srv/kulup/index.html ve 8062 test cikti
+fab74ff Adım 3: nginx 8062 portu ve /srv/kulup ayari
+3de956e Adım 2: kulup klasoru ve izinleri
+ba7cd7e Adım 1: makine bilgileri
+=== KANITLAR ===
+total 40
+drwxr-xr-x 2 omerfaruk omerfaruk 4096 Dec 18 02:50 .
+drwxr-xr-x 4 omerfaruk omerfaruk 4096 Dec 18 02:44 ..
+-rw-r--r-- 1 omerfaruk omerfaruk  446 Dec 18 02:44 1-makine.txt
+-rw-r--r-- 1 omerfaruk omerfaruk   81 Dec 18 02:46 2-klasor.txt
+-rw-r--r-- 1 omerfaruk omerfaruk 2413 Dec 18 02:48 3-nginx-ayar.txt
+-rw-r--r-- 1 omerfaruk omerfaruk 1592 Dec 18 02:48 3-nginx.txt
+-rw-r--r-- 1 omerfaruk omerfaruk  445 Dec 18 02:49 4-site.txt
+-rw-r--r-- 1 omerfaruk omerfaruk   86 Dec 18 02:49 5-log.txt
+-rw-r--r-- 1 omerfaruk omerfaruk  132 Dec 18 02:49 5-port.txt
+-rw-r--r-- 1 omerfaruk omerfaruk  439 Dec 18 02:50 6-ozet.txt
+=== NGINX ===
+enabled
+active
+=== PORT 8062 ===
+LISTEN 0      511           0.0.0.0:8062      0.0.0.0:*          
+LISTEN 0      511              [::]:8062         [::]:*          
+=== HTTP TEST ===
+200
